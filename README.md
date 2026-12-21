@@ -2,14 +2,16 @@
 
 A desktop motion graphics editor for Windows.
 
-## Download
+## Download the beta
 
-**[Download Nez Motion for Windows](https://github.com/Vincentjhon31/Nez-Motion-releases/releases/latest/download/NezMotion-Setup.exe)** (about 1 MB)
+**[Download Nez Motion 0.21.1 beta 1 for Windows](https://github.com/Vincentjhon31/Nez-Motion-releases/releases/download/v0.21.1-beta.1/NezMotion-Setup.exe)** (about 1 MB)
 
-The installer downloads the rest of Nez Motion (about 300 MB) while it installs, so it needs internet.
+This is a **beta**: things may still break. Save your projects often, and tell us what went wrong and what you were doing when it happened.
+
+The installer downloads the rest of Nez Motion (about 370 MB) while it installs, so it needs internet.
 After that Nez Motion works offline.
 
-No internet on the PC? Use **NezMotion-Portable.exe** from the [latest release](https://github.com/Vincentjhon31/Nez-Motion-releases/releases/latest): it runs without installing.
+No internet on the PC? Download **[NezMotion-Portable.exe](https://github.com/Vincentjhon31/Nez-Motion-releases/releases/download/v0.21.1-beta.1/NezMotion-Portable.exe)** instead: it runs without installing.
 
 Windows may show “Windows protected your PC” because Nez Motion is not signed yet. Choose **More info → Run anyway**.
 
